@@ -94,6 +94,4 @@ Passionate about building practical web-based systems that solve real-world prob
 
 ---
 
-<p align="center">
-⭐ <i>Building practical systems that make technology useful for real-world applications.</i>
-</p>
+
